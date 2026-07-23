@@ -23,7 +23,7 @@ class TaskController extends Controller
     public function show(string $id) : void {
         $task = $this->findTaskOrFail($id);
 
-        $this->render("tasks.index", [
+        $this->render("tasks.show", [
             "pageTitle" => $task["title"],
             "task" => $task
         ]);

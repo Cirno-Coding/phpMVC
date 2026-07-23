@@ -18,7 +18,7 @@ class Database
             "mysql:host=%s;port=%s;dbname=%s;charset=%s",
             $config["host"],
             $config["port"],
-            $config["dbname"],
+            $config["database"],
             $config["charset"]
         );
 

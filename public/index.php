@@ -27,5 +27,9 @@ spl_autoload_register(function (string $className): void {
 
 $router = new Router();
 require_once BASE_PATH . "/routes/web.php";
+$router->dispatch(
+    $_SERVER["REQUEST_METHOD"],
+    $_SERVER["REQUEST_URI"]
+);
 
 ?>

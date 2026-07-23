@@ -85,7 +85,7 @@ class Router
         $pattern = "#^" . rtrim($pattern, "/") . "$#";
 
         if ($routeUri === "/") {
-            $pattern = "#^/$%";
+            $pattern = "#^/$#";
         }
 
         if (!preg_match($pattern, $requestPath, $matches)) {
